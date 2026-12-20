@@ -1,0 +1,9 @@
+.env
+.env.lock
+.venv/
+build/
+dist/
+*.spec
+__pycache__/
+*.py[cod]
+bot/state.sqlite3
